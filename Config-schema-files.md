@@ -15,7 +15,7 @@ In order to support needed operations like merging on key collisions, you cannot
 There are two fields that are most relevant here, `extends` and `config`. These are the minimum required fields for a valid Ranvier config schema. This tells Ranvier that you have a config file with the name `users` and it stores DB connection info. It also tells Ranvier that the base of this JSON file should be the `staging.json` file. 
 
 ## Extends
-The `extends` field allows you to keep common config values stored in one place e.g. environment-wide config. Any file which `extends` another will contain the values of the `config` field as well as it's own. In the case of a key collision between the files, the "inheritor" (or `users.json` in this case), will take precedence. `Extends` contains a list of string filepaths which are relative to the root of your **Git repo**. Meaning if you have a Git repo that looks like
+The `extends` field allows you to keep common config values stored in one place e.g. environment-wide config. Any file which `extends` another will contain the values of the `config` field as well as its own. In the case of a key collision between the files, the "inheritor" (or `users.json` in this case), will take precedence. `Extends` contains a list of string filepaths which are relative to the root of your **Git repo**. Meaning if you have a Git repo that looks like
 ```
 ├── users.json
 └── env
