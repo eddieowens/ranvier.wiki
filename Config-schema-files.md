@@ -1,4 +1,4 @@
-In order to support needed operations like merging on key collisions, you cannot provide Ranvier with your raw config file. Ranvier requires a format that is actually very simple. For example, let's say we have config for our user's service that we'll store in `users.json`
+In order to support needed operations like merging on key collisions, you cannot provide Ranvier with your raw config file. Ranvier requires a specific (yet simple) JSON format. For example, let's say we have config for our user's service that we'll store in `users.json`
 ```json
 {
   "extends": [
