@@ -34,3 +34,5 @@ And you wanted to extend `env/staging.json` in `users.json` the schema file woul
 }
 ```
 And now `users.json` will store all of the config listed in the `config` field as well as all of the config listed in `env.staging.json`.
+
+For more detailed info, see the [model](https://github.com/eddieowens/ranvier/blob/master/lang/domain/schema.go) itself.
